@@ -1,0 +1,6 @@
+path: C:/Users/Alunos/Documents/EduardoCarvalho/smartblock_vision/dataset/yolo_seg
+train: images/train
+val: images/val
+
+names:
+  0: smartblock

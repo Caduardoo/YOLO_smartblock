@@ -421,7 +421,7 @@ def save_recording(frames: list[np.ndarray], fps: int = 30) -> None:
 
 def main() -> None:
     print("Project Root:", PROJECT_ROOT)
-    print("1 - Intel RealSense D415 (1080p RGB)")
+    print("1 - Intel RealSense D415")
     print("2 - Generic USB camera")
     choice = input("Select camera source (1 or 2): ").strip()
 

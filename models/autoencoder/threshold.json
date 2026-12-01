@@ -1,0 +1,7 @@
+{
+  "mean_val_score": 0.063524,
+  "std_val_score": 0.012705,
+  "threshold": 0.101638,
+  "top_ratio": 0.05,
+  "input_size": 256
+}
