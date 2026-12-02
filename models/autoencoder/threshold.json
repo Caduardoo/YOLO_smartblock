@@ -1,7 +1,8 @@
 {
-  "mean_val_score": 0.063524,
-  "std_val_score": 0.012705,
-  "threshold": 0.101638,
-  "top_ratio": 0.05,
+  "mean_val_score": 0.113742,
+  "p95_val_score": 0.176903,
+  "p98_val_score": 0.181844,
+  "threshold": 0.181844,
+  "top_ratio": 0.04,
   "input_size": 256
 }
