@@ -21,7 +21,7 @@ from train_ae import (
 )
 
 PROJECT_ROOT = Path.cwd()
-YOLO_WEIGHTS = PROJECT_ROOT / "runs" / "segment" / "runs" / "segment" / "smartblock_seg" / "weights" / "best.pt"
+YOLO_WEIGHTS = PROJECT_ROOT / "runs" / "segment" / "smartblock_seg" / "weights" / "best.pt"
 AE_WEIGHTS = PROJECT_ROOT / "models" / "autoencoder" / "autoencoder_best.pt"
 AE_META = PROJECT_ROOT / "models" / "autoencoder" / "threshold.json"
 CAPTURES_DIR = PROJECT_ROOT / "captures"
